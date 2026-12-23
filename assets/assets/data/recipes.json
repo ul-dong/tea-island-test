@@ -1,0 +1,202 @@
+[
+  {
+    "id": "chamomile_honey",
+    "ingredients": ["chamomile", "honey"],
+    "name": "꿀 한 숟갈 캐모마일",
+    "description": "포근한 꽃 향에 단맛을 한 숟갈 더한, 잠들기 전의 차예요.",
+    "effect": "예로부터 잠들기 전, 목이 칼칼한 밤에 즐겨 마셨어요.",
+    "guest": "doto"
+  },
+  {
+    "id": "lavender_lemon_balm",
+    "ingredients": ["lavender", "lemon_balm"],
+    "name": "쉬어 가는 밤의 차",
+    "description": "보랏빛 꽃 향과 레몬 향 잎이 조용히 섞인 차예요.",
+    "effect": "예로부터 긴장을 풀고 잠들고 싶을 때 마셨어요.",
+    "guest": "mori"
+  },
+  {
+    "id": "mint_ginger",
+    "ingredients": ["mint", "ginger"],
+    "name": "바람 머무는 차",
+    "description": "시원한 잎과 따뜻한 뿌리가 함께 머무는 차예요.",
+    "effect": "예로부터 속이 더부룩하거나 울렁일 때 마셨어요.",
+    "guest": "sor"
+  },
+  {
+    "id": "rose_hibiscus",
+    "ingredients": ["rose", "hibiscus"],
+    "name": "붉은 빛 꽃잎 차",
+    "description": "꽃잎 향 위로 새콤한 붉은 빛이 번지는 차예요.",
+    "effect": "예로부터 기분을 달래고 싶은 더운 날 즐겨 마셨어요.",
+    "guest": "lumi"
+  },
+  {
+    "id": "chamomile_lavender",
+    "ingredients": ["chamomile", "lavender"],
+    "name": "두 꽃 자장가",
+    "description": "예로부터 잠들기 전에 마시던 두 꽃을 함께 우린 차예요.",
+    "effect": "예로부터 잠 못 드는 밤, 마음을 가라앉힐 때 마셨어요."
+  },
+  {
+    "id": "chamomile_mint",
+    "ingredients": ["chamomile", "mint"],
+    "name": "가벼운 저녁 차",
+    "description": "포근한 꽃 향에 시원한 잎을 더한, 배부른 저녁 뒤의 차예요.",
+    "effect": "예로부터 저녁 뒤 속이 더부룩할 때 즐겨 마셨어요."
+  },
+  {
+    "id": "honey_lavender",
+    "ingredients": ["honey", "lavender"],
+    "name": "보랏빛 꿀차",
+    "description": "보랏빛 꽃 향에 단맛을 한 숟갈 녹인, 목이 칼칼한 밤의 차예요.",
+    "effect": "예로부터 목이 칼칼하고 마음이 어수선한 밤에 마셨어요."
+  },
+  {
+    "id": "honey_mint",
+    "ingredients": ["honey", "mint"],
+    "name": "시원한 꿀 한 모금",
+    "description": "시원한 잎에 단맛을 한 숟갈 더한, 잔치가 끝난 밤의 차예요.",
+    "effect": "예로부터 목이 칼칼하거나 속이 더부룩할 때 마셨어요."
+  },
+  {
+    "id": "lavender_mint",
+    "ingredients": ["lavender", "mint"],
+    "name": "산책길 차",
+    "description": "보랏빛 꽃 향 사이로 시원한 잎 향이 지나가는 차예요.",
+    "effect": "예로부터 마음을 가라앉히고 속을 달랠 때 마셨어요."
+  },
+  {
+    "id": "chamomile_lemon_balm",
+    "ingredients": ["chamomile", "lemon_balm"],
+    "name": "느긋한 오후 차",
+    "description": "포근한 꽃 향에 레몬 향 잎을 더한, 어깨를 내려놓는 오후의 차예요.",
+    "effect": "예로부터 긴장을 풀고 쉬고 싶을 때 즐겨 마셨어요."
+  },
+  {
+    "id": "chamomile_rose",
+    "ingredients": ["chamomile", "rose"],
+    "name": "꽃잎 이불 차",
+    "description": "노란 꽃과 분홍 꽃잎을 함께 우린, 이불처럼 포근한 차예요.",
+    "effect": "예로부터 기분이 가라앉은 밤, 잠들기 전에 마셨어요."
+  },
+  {
+    "id": "honey_lemon_balm",
+    "ingredients": ["honey", "lemon_balm"],
+    "name": "레몬 잎 꿀차",
+    "description": "레몬 향 잎에 단맛을 한 숟갈 녹인, 어깨가 굳은 날 저녁의 차예요.",
+    "effect": "예로부터 긴장한 날, 목이 칼칼할 때 마셨어요."
+  },
+  {
+    "id": "honey_rose",
+    "ingredients": ["honey", "rose"],
+    "name": "분홍 꿀 한 잔",
+    "description": "꽃잎 향에 단맛을 한 숟갈 더한, 기분이 가라앉은 날의 차예요.",
+    "effect": "예로부터 기분을 달래고 목을 축일 때 마셨어요."
+  },
+  {
+    "id": "lavender_rose",
+    "ingredients": ["lavender", "rose"],
+    "name": "두 빛 꽃밭 차",
+    "description": "보랏빛 꽃과 분홍 꽃잎 향이 함께 피어나는 차예요.",
+    "effect": "예로부터 마음과 기분을 달래고 싶을 때 마셨어요."
+  },
+  {
+    "id": "lemon_balm_mint",
+    "ingredients": ["lemon_balm", "mint"],
+    "name": "초록 바람 차",
+    "description": "레몬 향 잎과 시원한 잎이 만난, 산들바람 같은 차예요.",
+    "effect": "예로부터 긴장을 풀고 저녁 뒤 속을 달랠 때 마셨어요."
+  },
+  {
+    "id": "lemon_balm_rose",
+    "ingredients": ["lemon_balm", "rose"],
+    "name": "다독이는 꽃잎 차",
+    "description": "레몬 향 잎 위에 꽃잎 향을 얹은, 마음을 다독이는 저녁의 차예요.",
+    "effect": "예로부터 긴장을 풀고 기분을 달랠 때 마셨어요."
+  },
+  {
+    "id": "mint_rose",
+    "ingredients": ["mint", "rose"],
+    "name": "시원한 꽃잎 차",
+    "description": "시원한 잎 사이로 꽃잎 향이 살며시 나는 차예요.",
+    "effect": "예로부터 기분을 달래고 속이 더부룩할 때 마셨어요."
+  },
+  {
+    "id": "chamomile_ginger",
+    "ingredients": ["chamomile", "ginger"],
+    "name": "노란 꽃 생강차",
+    "description": "포근한 꽃 향에 따뜻한 뿌리를 더한, 속이 울렁이는 저녁의 차예요.",
+    "effect": "예로부터 속이 울렁이거나 불편한 저녁에 마셨어요."
+  },
+  {
+    "id": "chamomile_hibiscus",
+    "ingredients": ["chamomile", "hibiscus"],
+    "name": "노을빛 꽃차",
+    "description": "노란 꽃에 새콤한 붉은 꽃을 띄운, 노을처럼 물드는 차예요.",
+    "effect": "예로부터 잠들기 전, 새콤한 맛으로 즐겨 마셨어요."
+  },
+  {
+    "id": "ginger_hibiscus",
+    "ingredients": ["ginger", "hibiscus"],
+    "name": "남쪽 장터 차",
+    "description": "따뜻한 뿌리에 새콤한 붉은 꽃을 더한, 더운 날 장터의 차예요.",
+    "effect": "예로부터 몸을 데우는 뿌리에 새콤한 맛을 더해 마셨어요."
+  },
+  {
+    "id": "ginger_honey",
+    "ingredients": ["ginger", "honey"],
+    "name": "꿀 생강차",
+    "description": "따뜻한 뿌리에 단맛을 한 숟갈 녹인, 으슬으슬한 밤의 차예요.",
+    "effect": "예로부터 으슬으슬하고 목이 칼칼할 때 즐겨 마셨어요."
+  },
+  {
+    "id": "ginger_lavender",
+    "ingredients": ["ginger", "lavender"],
+    "name": "눈 고개 차",
+    "description": "보랏빛 꽃 향 아래 따뜻한 뿌리가 숨은, 추운 밤의 차예요.",
+    "effect": "예로부터 몸을 데우고 마음을 가라앉힐 때 마셨어요."
+  },
+  {
+    "id": "ginger_lemon_balm",
+    "ingredients": ["ginger", "lemon_balm"],
+    "name": "풀어 주는 뿌리 차",
+    "description": "레몬 향 잎과 따뜻한 뿌리가 만난, 어깨와 속을 풀어 주던 차예요.",
+    "effect": "예로부터 긴장을 풀고 울렁이는 속을 달랠 때 마셨어요."
+  },
+  {
+    "id": "ginger_rose",
+    "ingredients": ["ginger", "rose"],
+    "name": "따뜻한 꽃잎 차",
+    "description": "꽃잎 향에 따뜻한 뿌리를 더한, 가라앉은 날을 데우는 차예요.",
+    "effect": "예로부터 몸을 데우고 기분을 달랠 때 마셨어요."
+  },
+  {
+    "id": "hibiscus_honey",
+    "ingredients": ["hibiscus", "honey"],
+    "name": "붉은 꿀 한 잔",
+    "description": "새콤한 붉은 꽃에 단맛을 한 숟갈 녹인, 더운 날의 차예요.",
+    "effect": "예로부터 더운 날 새콤달콤하게 즐겨 마셨어요."
+  },
+  {
+    "id": "hibiscus_lavender",
+    "ingredients": ["hibiscus", "lavender"],
+    "name": "보랏빛 노을 차",
+    "description": "보랏빛 꽃 향 위로 새콤한 붉은 빛이 번지는 차예요.",
+    "effect": "예로부터 마음을 가라앉히며 새콤한 맛으로 마셨어요."
+  },
+  {
+    "id": "hibiscus_lemon_balm",
+    "ingredients": ["hibiscus", "lemon_balm"],
+    "name": "새콤한 초록 차",
+    "description": "레몬 향 잎에 새콤한 붉은 꽃을 띄운, 후텁지근한 밤의 차예요.",
+    "effect": "예로부터 더운 날 긴장을 풀며 즐겨 마셨어요."
+  },
+  {
+    "id": "hibiscus_mint",
+    "ingredients": ["hibiscus", "mint"],
+    "name": "붉은 바람 차",
+    "description": "시원한 잎과 새콤한 붉은 꽃이 만난, 달아오른 날의 차예요.",
+    "effect": "예로부터 더운 날 시원하게, 속을 달랠 때 마셨어요."
+  }
+]
