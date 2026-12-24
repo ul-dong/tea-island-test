@@ -22,12 +22,20 @@
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="작은 섬의 찻집">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <!-- 그림이 뜨기 전, 화면 끝(노치·홈 막대), 고무줄 스크롤에서도 검은 바탕이 보이지 않게: 낮 하늘색 (WorldArt.islandDayTop) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#B6CFDF">
+  <meta name="color-scheme" content="light">
+  <style>
+    html, body { margin: 0; min-height: 100%; background: #B6CFDF; overscroll-behavior: none; }
+  </style>
 
   <title>작은 섬의 찻집</title>
   <link rel="manifest" href="manifest.json">
