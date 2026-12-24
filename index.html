@@ -35,12 +35,101 @@
   <meta name="color-scheme" content="light">
   <style>
     html, body { margin: 0; min-height: 100%; background: #B6CFDF; overscroll-behavior: none; }
+
+    /* 여는 화면: 게임이 첫 장면을 그릴 때까지. 앱 안의 같은 화면은 lib/ui/loading_view.dart (그림·색·빠르기를 함께 고친다) */
+    #splash {
+      position: fixed; inset: 0; z-index: 10; box-sizing: border-box; padding: 16px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: #B6CFDF; color: #5B4B3A; text-align: center; word-break: keep-all;
+      font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      -webkit-user-select: none; user-select: none;
+      transition: opacity .3s ease-out;
+    }
+    #splash.gone { opacity: 0; pointer-events: none; }
+    #splash svg { display: block; flex: none; }
+    #splash p { margin: 10px 0 0; }
+    #splash button {
+      margin-top: 16px; min-height: 44px; padding: 0 24px; border: 0; border-radius: 22px;
+      background: #FFFBF0; color: inherit; font: inherit; font-weight: 700; cursor: pointer; touch-action: manipulation;
+    }
+    #splash button[hidden] { display: none; }
+    #splash .steam path { opacity: 0; animation: steam 2.4s linear infinite; }
+    #splash .steam path:nth-child(2) { animation-delay: -.8s; }
+    #splash .steam path:nth-child(3) { animation-delay: -1.6s; }
+    @keyframes steam {
+      0% { opacity: 0; transform: translateY(8px); }
+      50% { opacity: .85; transform: translateY(-1px); }
+      100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #splash { transition: none; }
+      #splash .steam path { animation: none; opacity: .85; transform: translateY(-1px); }
+    }
   </style>
+  <noscript><style>#splash-text { display: none; }</style></noscript>
 
   <title>작은 섬의 찻집</title>
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <div id="splash">
+    <svg width="160" height="150" viewBox="0 0 160 150" fill="none" stroke-linecap="round" aria-hidden="true">
+      <g class="steam" stroke="#FFFBF0" stroke-width="5">
+        <path d="M64 56Q58 48 64 40Q70 32 64 24"/>
+        <path d="M80 56Q74 48 80 40Q86 32 80 24"/>
+        <path d="M96 56Q90 48 96 40Q102 32 96 24"/>
+      </g>
+      <ellipse cx="80" cy="137" rx="54" ry="7" fill="#5B4B3A" fill-opacity=".12"/>
+      <ellipse cx="80" cy="128" rx="52" ry="9" fill="#E9D9BD"/>
+      <ellipse cx="80" cy="125" rx="52" ry="9" fill="#FFF6E3"/>
+      <path d="M114 80C138 74 140 108 108 108" stroke="#FFFBF0" stroke-width="8"/>
+      <path d="M42 70C42 104 54 122 80 122C106 122 118 104 118 70Z" fill="#FFFBF0"/>
+      <ellipse cx="80" cy="70" rx="38" ry="9" fill="#FFF6E3"/>
+      <ellipse cx="80" cy="71" rx="32" ry="6" fill="#D99A6C"/>
+      <circle cx="68" cy="93" r="2.6" fill="#5B4B3A"/>
+      <circle cx="92" cy="93" r="2.6" fill="#5B4B3A"/>
+      <ellipse cx="60" cy="100" rx="5" ry="3" fill="#E58F7B" fill-opacity=".45"/>
+      <ellipse cx="100" cy="100" rx="5" ry="3" fill="#E58F7B" fill-opacity=".45"/>
+      <path d="M75 98Q80 103 85 98" stroke="#5B4B3A" stroke-width="2.2"/>
+    </svg>
+    <p id="splash-text" role="status">찻집 문 여는 중…</p>
+    <noscript><p>자바스크립트를 켜면 찻집 문이 열려요.</p></noscript>
+    <button id="splash-reload" type="button" hidden>새로고침</button>
+  </div>
+  <script>
+    (function () {
+      var splash = document.getElementById('splash');
+      var button = document.getElementById('splash-reload');
+      var done = false;
+      button.onclick = function () { location.reload(); };
+
+      // 늦어질 뿐일 수도 있으니 걷지는 않는다. 나중에라도 게임이 준비되면 teaIslandReady 가 걷는다.
+      function slow() {
+        if (done || !button.hidden) return;
+        document.getElementById('splash-text').textContent = '조금 오래 걸리네요. 새로고침해 볼까요?';
+        button.hidden = false;
+      }
+      var timer = setTimeout(slow, 30000);
+      // flutter_bootstrap.js 나 main.dart.js 를 내려받지 못했을 때 (불러오기 오류는 위로 퍼지지 않아 capture 로 듣는다)
+      window.addEventListener('error', function (e) {
+        if (e.target && e.target.tagName === 'SCRIPT') slow();
+      }, true);
+
+      // 게임이 첫 장면(또는 오류 글)을 그린 뒤 부른다 (lib/ui/page_splash_web.dart)
+      window.teaIslandReady = function () {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        // 그린 것이 실제로 화면에 나온 다음 프레임부터 옅어지게
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            splash.classList.add('gone');
+            setTimeout(function () { splash.remove(); }, 320);
+          });
+        });
+      };
+    })();
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
