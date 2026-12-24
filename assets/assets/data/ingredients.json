@@ -11,7 +11,9 @@
     "inTrial": true,
     "lore": "예로부터 잠들기 전에 마시던 꽃이에요.",
     "traditionalUse": "잠 못 드는 밤, 불안, 속이 불편할 때",
-    "use": "잠들기 전에"
+    "use": "잠들기 전에",
+    "steepSpeed": 0.95,
+    "sweetSpot": 0.36
   },
   {
     "id": "honey",
@@ -25,7 +27,9 @@
     "inTrial": true,
     "lore": "목이 칼칼할 때 한 숟갈씩 넣던 단맛이에요.",
     "traditionalUse": "목이 아플 때, 기침",
-    "use": "목이 칼칼할 때"
+    "use": "목이 칼칼할 때",
+    "steepSpeed": 0.85,
+    "sweetSpot": 0.3
   },
   {
     "id": "lavender",
@@ -39,7 +43,9 @@
     "inTrial": true,
     "lore": "마음이 시끄러운 밤에 향을 맡던 꽃이에요.",
     "traditionalUse": "마음을 가라앉힐 때, 잠",
-    "use": "마음 차분히"
+    "use": "마음 차분히",
+    "steepSpeed": 0.95,
+    "sweetSpot": 0.2
   },
   {
     "id": "lemon_balm",
@@ -53,7 +59,9 @@
     "inTrial": true,
     "lore": "긴장을 풀어 준다고 해서 '마음의 허브'라 불렸대요.",
     "traditionalUse": "긴장을 풀 때, 잠, 소화",
-    "use": "긴장 풀 때"
+    "use": "긴장 풀 때",
+    "steepSpeed": 1.05,
+    "sweetSpot": 0.27
   },
   {
     "id": "mint",
@@ -67,7 +75,9 @@
     "inTrial": true,
     "lore": "배부른 저녁 뒤에 마시던 시원한 잎이에요.",
     "traditionalUse": "소화, 더부룩할 때",
-    "use": "더부룩할 때"
+    "use": "더부룩할 때",
+    "steepSpeed": 1.15,
+    "sweetSpot": 0.26
   },
   {
     "id": "ginger",
@@ -81,7 +91,9 @@
     "inTrial": false,
     "lore": "속이 울렁일 때 몸을 데워 주던 뿌리예요.",
     "traditionalUse": "속이 울렁일 때, 몸을 데울 때",
-    "use": "몸 데울 때"
+    "use": "몸 데울 때",
+    "steepSpeed": 0.75,
+    "sweetSpot": 0.28
   },
   {
     "id": "rose",
@@ -95,7 +107,9 @@
     "inTrial": true,
     "lore": "기분이 가라앉은 날, 향으로 마시던 꽃잎이에요.",
     "traditionalUse": "기분을 달랠 때, 생리통",
-    "use": "기분 달랠 때"
+    "use": "기분 달랠 때",
+    "steepSpeed": 1.0,
+    "sweetSpot": 0.25
   },
   {
     "id": "hibiscus",
@@ -109,6 +123,8 @@
     "inTrial": false,
     "lore": "새콤한 붉은 빛이 마음까지 깨워 줘요.",
     "traditionalUse": "새콤한 맛, 더운 날",
-    "use": "더운 날에"
+    "use": "더운 날에",
+    "steepSpeed": 1.35,
+    "sweetSpot": 0.26
   }
 ]
