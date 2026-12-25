@@ -1,0 +1,130 @@
+[
+  {
+    "id": "cup_set",
+    "name": "새 찻잔 세트",
+    "source": "codex",
+    "need": 5,
+    "placed": "계산대 쟁반 위에 놓였어요.",
+    "description": "노랑, 민트, 분홍 찻잔. 오늘은 어느 잔에 따를까 고르는 재미가 생겼다."
+  },
+  {
+    "id": "flower_vase",
+    "name": "꽃 한 아름 꽃병",
+    "source": "codex",
+    "need": 10,
+    "placed": "계산대 왼쪽에 놓였어요.",
+    "description": "밭에서 딴 라벤더와 장미, 캐모마일을 한 아름 꽂았다. 문을 열면 향이 먼저 반긴다."
+  },
+  {
+    "id": "floor_cushions",
+    "name": "폭신한 쿠션",
+    "source": "codex",
+    "need": 15,
+    "placed": "동그란 깔개 위에 놓였어요.",
+    "description": "민트색 하나, 꿀색 하나. 한번 앉으면 일어나기 싫어지는 게 딱 하나 흠이다."
+  },
+  {
+    "id": "island_frame",
+    "name": "섬 그림 액자",
+    "source": "codex",
+    "need": 20,
+    "placed": "계산대 앞에 걸렸어요.",
+    "description": "언덕 위 작은 찻집을 그린 그림. 창문을 자세히 보면 찻잔이 놓여 있다."
+  },
+  {
+    "id": "window_garden",
+    "name": "창가 화분",
+    "source": "codex",
+    "need": 28,
+    "placed": "창가에 놓였어요.",
+    "description": "도감을 끝까지 채운 날 심은 꽃. 밤에도 달을 보며 조금씩 자란다."
+  },
+  {
+    "id": "golden_spoons",
+    "name": "금빛 찻숟가락",
+    "source": "perfect",
+    "need": 10,
+    "placed": "계산대 오른쪽에 놓였어요.",
+    "description": "완벽한 한 잔을 저을 때만 꺼내는 숟가락. 잘 닦아 두어 늘 반짝인다."
+  },
+  {
+    "id": "shining_teapot",
+    "name": "반짝이는 찻주전자",
+    "source": "perfect",
+    "need": 30,
+    "placed": "계산대 한가운데 놓였어요.",
+    "description": "알맞은 색을 서른 번이나 맞춘 손을 위한 찻주전자. 뚜껑을 열면 빛이 톡 튄다."
+  },
+  {
+    "id": "bori_signboard",
+    "name": "빵집 칠판 메뉴판",
+    "source": "heart",
+    "need": 2,
+    "guest": "bori",
+    "placed": "계산대 앞에 세워졌어요.",
+    "description": "보리가 분필로 그린 지붕빵. 오늘의 메뉴는 늘 빵이랑 차다."
+  },
+  {
+    "id": "bori_bell",
+    "name": "다 됐어요 종",
+    "source": "heart",
+    "need": 3,
+    "guest": "bori",
+    "placed": "계산대 끝에 놓였어요.",
+    "description": "땡, 하고 치면 언덕 위 빵집까지 들린다는 종. 보리가 정말 달려온다."
+  },
+  {
+    "id": "kongi_watering_can",
+    "name": "물뿌리개 꽃꽂이",
+    "source": "heart",
+    "need": 2,
+    "guest": "kongi",
+    "placed": "계산대 앞에 놓였어요.",
+    "description": "졸졸 새던 물뿌리개가 꽃병이 되었다. 물은 콩이가 꼭 접시에 받쳐 준다."
+  },
+  {
+    "id": "kongi_wreath",
+    "name": "콩이네 꽃밭 리스",
+    "source": "heart",
+    "need": 3,
+    "guest": "kongi",
+    "placed": "창문에 걸렸어요.",
+    "description": "콩이네 꽃밭의 첫 꽃으로 엮은 리스. 어딘가에 길 찾는 꽃이 숨어 있다."
+  },
+  {
+    "id": "naru_life_ring",
+    "name": "갈매기가 안 앉는 튜브",
+    "source": "heart",
+    "need": 2,
+    "guest": "naru",
+    "placed": "계산대 앞에 걸렸어요.",
+    "description": "갈매기가 본체만체한 새 구명 튜브. 찻집에서는 인기가 좋다."
+  },
+  {
+    "id": "naru_float_lamp",
+    "name": "유리 부표 등",
+    "source": "heart",
+    "need": 3,
+    "guest": "naru",
+    "placed": "창가에 놓였어요.",
+    "description": "갈매기가 뱃삯으로 낸 유리 부표에 작은 불을 넣었다. 나루가 바다에서 알아본다."
+  },
+  {
+    "id": "nabi_yarn_basket",
+    "name": "나비의 털실 바구니",
+    "source": "heart",
+    "need": 2,
+    "guest": "nabi",
+    "placed": "오른쪽 벽 옆에 놓였어요.",
+    "description": "나비가 맡겨 둔 털실 한 바구니. 찻집에서는 한 뭉치도 사라지지 않는다."
+  },
+  {
+    "id": "nabi_blanket",
+    "name": "모두의 뜨개 담요",
+    "source": "heart",
+    "need": 3,
+    "guest": "nabi",
+    "placed": "긴 의자에 덮였어요.",
+    "description": "섬 사람들 목도리를 뜨고 남은 실로 만든 담요. 빠진 코가 하나도 없다."
+  }
+]
